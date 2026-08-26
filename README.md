@@ -16,9 +16,6 @@ I build modern, responsive and interactive web applications.
 
 ## 🚀 Featured Project
 
-### 🍔 LITTLE & BIG
-
-Interactive fast-food ordering website with a unique LITTLE & BIG size concept.
 
 🌐 **[View Live Website](https://little-and-big.vercel.app)**
 
